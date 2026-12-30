@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plagiarism self-check: did you copy too much from your sources?</title>
+<meta name="description" content="Compare your assignment or thesis with the PDFs you used, before you submit it. See every copied sentence, with the page in the source. Free, no account, nothing is uploaded.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://anasbalochh.github.io/plagiarism-self-check/">
+<meta property="og:title" content="Did you copy too much from your sources?">
+<meta property="og:description" content="Compare your draft with the PDFs you used, before you submit it. Free, no account, nothing is uploaded.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314532f'/%3E%3Cpath d='M7 10h18M7 22h12' stroke='%23fff' stroke-width='3'/%3E%3Cpath d='M7 16h18' stroke='%23ffb8a8' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header class="band">
+  <div class="wide">
+    <h1>Did you copy too much?</h1>
+    <p class="lead">Compare your assignment with the papers you used, before you submit it. You see each sentence that is still in the author’s words, and where it stands in the source.</p>
+    <form id="form">
+      <fieldset>
+        <legend>1. Your draft</legend>
+        <label class="drop" id="drop-draft" for="draft"><strong>Choose your draft</strong><span>or drop it here (.docx, .pdf or .txt)</span></label>
+        <input id="draft" type="file" accept=".docx,.pdf,.txt">
+        <ul id="draft-list" class="files"></ul>
+        <details><summary>Paste text instead</summary><label for="draft-text">Text of your draft</label><textarea id="draft-text" rows="5"></textarea></details>
+      </fieldset>
+      <fieldset>
+        <legend>2. The sources you used</legend>
+        <label class="drop" id="drop-sources" for="sources"><strong>Choose your sources</strong><span>or drop them here, as many as you like</span></label>
+        <input id="sources" type="file" accept=".docx,.pdf,.txt" multiple>
+        <ul id="source-list" class="files"></ul>
+        <details><summary>Paste text instead</summary><label for="source-text">Text of a source, such as a web page</label><textarea id="source-text" rows="5"></textarea></details>
+      </fieldset>
+      <div class="row"><button id="go">Compare</button><button id="example" type="button" class="quiet">Try an example</button><p>Free, no account. Your files stay on your computer: this page can’t send anything.</p></div>
+    </form>
+    <p id="message" role="alert"></p>
+  </div>
+</header>
+<main class="band">
+  <div class="wide">
+    <section id="results" aria-labelledby="summary" hidden>
+      <h2 id="summary" tabindex="-1"></h2>
+      <p id="detail"></p>
+      <div class="columns">
+        <div id="cards"></div>
+        <article id="text" aria-label="Your draft, with the passages marked"></article>
+      </div>
+    </section>
+    <section class="how">
+      <h2>What the marks mean</h2>
+      <dl>
+        <div><dt class="tag copied">Copied</dt><dd>The author’s words, without quotation marks and without a citation. Quote it, or close the source and write it again from memory. Cite it either way.</dd></div>
+        <div><dt class="tag unmarked">Cited, not quoted</dt><dd>You name a source, but the words are still the author’s. A citation alone doesn’t make them yours. Changing a few words doesn’t either.</dd></div>
+        <div><dt class="tag uncited">Quoted, not cited</dt><dd>It has quotation marks, but I see no citation next to it.</dd></div>
+        <div><dt class="tag fine">Quoted and cited</dt><dd>As it should be.</dd></div>
+      </dl>
+      <p>Short matches are listed apart. Most are phrases that everybody uses, or names.</p>
+    </section>
+    <section class="how">
+      <h2>What it can’t tell you</h2>
+      <p>It compares your draft only with the files you give it. It doesn’t search the web, so it is no Turnitin report, and its percentage is not Turnitin’s. If you took something from a page you didn’t add, you won’t see it here.</p>
+      <p>It finds equal words, not equal ideas. An idea you took from somebody needs a citation even when nothing is marked.</p>
+    </section>
+  </div>
+</main>
+<footer class="band"><div class="wide">Open source: <a href="https://github.com/anasbalochh/plagiarism-self-check">code, tests and how often it is wrong</a>. Also free: <a href="https://anasbalochh.github.io/fake-reference-checker/">are your references real?</a></div></footer>
+</body>
+</html>
