@@ -47,7 +47,7 @@ I tried it in December 2026 with 12 open papers on one subject, smartphone addic
 | About one word in four changed | **7 of 10**, 2 more only as a short match |
 | The same idea in my own words | **0 of 10**, as it should be |
 
-Then I compared the papers with each other: 66 pairs, about 65,000 words. It marked 11 long passages. The words really are nearly the same, but they are the usual sentences of a methods section, such as "rated on a 6-point Likert scale ranging from 1 (strongly disagree) to 6 (strongly agree)". So expect a few of those in yours. Another 53 short matches are listed apart and not counted.
+Then I compared the papers with each other: 66 pairs, about 67,000 words. It marked 11 long passages. The words really are nearly the same, but they are the usual sentences of a methods section, such as "rated on a 6-point Likert scale ranging from 1 (strongly disagree) to 6 (strongly agree)". So expect a few of those in yours. Another 53 short matches are listed apart and not counted.
 
 I set the limits with these same papers, so it may do a little worse on yours. The PDFs I tried were made with Edge, in two columns. I haven't tried PDFs from journals or LaTeX yet. If one goes wrong, please [open an issue](https://github.com/anasbalochh/plagiarism-self-check/issues).
 
